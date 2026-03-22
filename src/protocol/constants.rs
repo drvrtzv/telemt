@@ -384,8 +384,8 @@ pub mod rpc_crypto_flags {
     pub const USE_CRC32C: u32 = 0x800;
 }
 
-pub const ME_CONNECT_TIMEOUT_SECS: u64 = 5;
-pub const ME_HANDSHAKE_TIMEOUT_SECS: u64 = 10;
+pub const ME_CONNECT_TIMEOUT_SECS: u64 = 10;
+pub const ME_HANDSHAKE_TIMEOUT_SECS: u64 = 30;
 
 #[cfg(test)]
 #[path = "tests/tls_size_constants_security_tests.rs"]
